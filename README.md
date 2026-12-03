@@ -10,14 +10,9 @@ Windows용 **FINAL FANTASY VII 2026 Steam판·GOG판**에 한국어 대사와 �
 
 ## 패치 받기
 
-배포용 `FF7_Korean_2026.7z`를 가지고 있다면 새 폴더에 압축을 모두 푸세요. GitHub에서 받는 경우에는 Git과 Git LFS를 설치한 뒤 아래 명령을 실행하세요. 동영상과 필드 데이터 파일 두 개가 Git LFS에 저장되어 있습니다.
+[**한글 패치 설치용 ZIP 다운로드**](https://github.com/m4k2g1p9-coder/FF7_Korean_2026/releases/download/v2026.11.21/FF7_Korean_2026.zip)
 
-```powershell
-git lfs install
-git clone https://github.com/m4k2g1p9-coder/FF7_Korean_2026.git
-```
-
-**Git 없이 ZIP으로 받으려면** 저장소의 **Code → Download ZIP**을 선택하세요. 압축을 푼 뒤 [필드 데이터 jfleve.lgp](common/payload/ff7/workingdir/data/field/jfleve.lgp)가 145,367,602바이트, [엔딩 동영상 ending2.avi](common/payload/ff7/workingdir/data/lang-ja/movies/ending2.avi)가 242,628,903바이트인지 확인하세요. 수백 바이트만 있다면 각 링크에서 **Download raw file**을 눌러 받은 파일을 같은 위치에 넣으세요.
+ZIP을 새 폴더에 모두 풀고 `FF7_Korean_2026` 폴더를 여세요. 설치기와 필드 데이터, 엔딩 동영상이 함께 들어 있습니다. 비밀번호 없이 반디집이나 Windows 탐색기로 풀 수 있습니다.
 
 ## 설치하고 실행하기
 
