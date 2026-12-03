@@ -1,0 +1,2573 @@
+{
+  "format": 1,
+  "native_exe_sha256": "458539466a971406c5bfa2d02645de7e5d6dc536463bc6434ecf9edab6c527a6",
+  "codec_sha256": "83471077d509a29e6ece0bdf30662b66831259ac59657b147674edaf6d342c29",
+  "patches": [
+    {
+      "id": "binary_native_encoded/FFVII.exe/01646fec",
+      "rva": 23363052,
+      "expected": "91838bff",
+      "replacement": "1a0b1fff"
+    },
+    {
+      "id": "native/title_additional_credits_jp",
+      "rva": 23363168,
+      "expected": "b4b7b7bcc7bcc2c1b4bf3fb6c5b8b7bcc7c6ff0000000000",
+      "replacement": "2cd73f062eff000000000000000000000000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01647200",
+      "rva": 23363584,
+      "expected": "dd44a46c728a44a4985e16d03aff00000000000000000000000000000000",
+      "replacement": "fa1906fbd03ffb37fa22093fc9bcbcff0000000000000000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164721e",
+      "rva": 23363614,
+      "expected": "7b2d8c6c9bfbdafbd4577d593eff00000000000000000000000000000000",
+      "replacement": "23fa5f153f02fac2fa7b180704ff00000000000000000000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164723c",
+      "rva": 23363644,
+      "expected": "958f576d25594bafdeff0000000000000000000000000000000000000000",
+      "replacement": "02fac20f2762891841afff00000000000000000000000000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01647280",
+      "rva": 23363712,
+      "expected": "d78274a0d0085e98d825519d656d25593eff",
+      "replacement": "fa04fab53f6cfb1332113ffa937eff000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4b0",
+      "rva": 23380656,
+      "expected": "5298668ed086ff",
+      "replacement": "fc6859fc9671ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4c0",
+      "rva": 23380672,
+      "expected": "43870b73ff000000",
+      "replacement": "2bfa97ff00000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4c8",
+      "rva": 23380680,
+      "expected": "4a5e4a72ff000000",
+      "replacement": "fae1fa3dff000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4d0",
+      "rva": 23380688,
+      "expected": "6f6d5969ff000000",
+      "replacement": "1f73ff0000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4d8",
+      "rva": 23380696,
+      "expected": "582fd058ff000000",
+      "replacement": "1cfbcb061cff0000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4e0",
+      "rva": 23380704,
+      "expected": "554f17a3ff000000",
+      "replacement": "fcb26dff00000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164b4e8",
+      "rva": 23380712,
+      "expected": "519d656dff000000",
+      "replacement": "fa937eff00000000"
+    },
+    {
+      "id": "native-menu-copy/0164b4f0",
+      "rva": 23380720,
+      "expected": "2444ac8a66ff",
+      "replacement": "fa28fd1959ff"
+    },
+    {
+      "id": "native-menu-copy/0164b4f8",
+      "rva": 23380728,
+      "expected": "4c9e985a8aff",
+      "replacement": "fb2a81ff0000"
+    },
+    {
+      "id": "font/01",
+      "rva": 23380916,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/02",
+      "rva": 23380920,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/03",
+      "rva": 23380924,
+      "expected": "3e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/04",
+      "rva": 23380928,
+      "expected": "3b000000",
+      "replacement": "14000000"
+    },
+    {
+      "id": "font/05",
+      "rva": 23380932,
+      "expected": "3c000000",
+      "replacement": "16000000"
+    },
+    {
+      "id": "font/06",
+      "rva": 23380936,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/07",
+      "rva": 23380940,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/09",
+      "rva": 23380948,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/0A",
+      "rva": 23380952,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/0B",
+      "rva": 23380956,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/0C",
+      "rva": 23380960,
+      "expected": "3d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/0D",
+      "rva": 23380964,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/0E",
+      "rva": 23380968,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/0F",
+      "rva": 23380972,
+      "expected": "34000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/10",
+      "rva": 23380976,
+      "expected": "3b000000",
+      "replacement": "14000000"
+    },
+    {
+      "id": "font/11",
+      "rva": 23380980,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/12",
+      "rva": 23380984,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/13",
+      "rva": 23380988,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/14",
+      "rva": 23380992,
+      "expected": "3e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/16",
+      "rva": 23381000,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/17",
+      "rva": 23381004,
+      "expected": "2e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/19",
+      "rva": 23381012,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/1A",
+      "rva": 23381016,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/1B",
+      "rva": 23381020,
+      "expected": "3d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/1C",
+      "rva": 23381024,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/1D",
+      "rva": 23381028,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/20",
+      "rva": 23381040,
+      "expected": "3d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/21",
+      "rva": 23381044,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/23",
+      "rva": 23381052,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/24",
+      "rva": 23381056,
+      "expected": "3d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/27",
+      "rva": 23381068,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/28",
+      "rva": 23381072,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/29",
+      "rva": 23381076,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/2A",
+      "rva": 23381080,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/2B",
+      "rva": 23381084,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/2C",
+      "rva": 23381088,
+      "expected": "3d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/2D",
+      "rva": 23381092,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/2F",
+      "rva": 23381100,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/30",
+      "rva": 23381104,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/31",
+      "rva": 23381108,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/32",
+      "rva": 23381112,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/3D",
+      "rva": 23381156,
+      "expected": "2a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/3E",
+      "rva": 23381160,
+      "expected": "32000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/40",
+      "rva": 23381168,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/41",
+      "rva": 23381172,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/42",
+      "rva": 23381176,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/43",
+      "rva": 23381180,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/44",
+      "rva": 23381184,
+      "expected": "32000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/45",
+      "rva": 23381188,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/46",
+      "rva": 23381192,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/47",
+      "rva": 23381196,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/48",
+      "rva": 23381200,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/49",
+      "rva": 23381204,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/4A",
+      "rva": 23381208,
+      "expected": "32000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/4B",
+      "rva": 23381212,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/4C",
+      "rva": 23381216,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/4D",
+      "rva": 23381220,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/4E",
+      "rva": 23381224,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/4F",
+      "rva": 23381228,
+      "expected": "2e000000",
+      "replacement": "29000000"
+    },
+    {
+      "id": "font/50",
+      "rva": 23381232,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/51",
+      "rva": 23381236,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/52",
+      "rva": 23381240,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/53",
+      "rva": 23381244,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/55",
+      "rva": 23381252,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/57",
+      "rva": 23381260,
+      "expected": "2e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/59",
+      "rva": 23381268,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "race_alias/5a",
+      "rva": 23381272,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/5C",
+      "rva": 23381280,
+      "expected": "32000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/5D",
+      "rva": 23381284,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/5E",
+      "rva": 23381288,
+      "expected": "33000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/5F",
+      "rva": 23381292,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/60",
+      "rva": 23381296,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/61",
+      "rva": 23381300,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/62",
+      "rva": 23381304,
+      "expected": "34000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/63",
+      "rva": 23381308,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/64",
+      "rva": 23381312,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/65",
+      "rva": 23381316,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/67",
+      "rva": 23381324,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "race_alias/68",
+      "rva": 23381328,
+      "expected": "32000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/69",
+      "rva": 23381332,
+      "expected": "2e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "race_alias/6a",
+      "rva": 23381336,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/6B",
+      "rva": 23381340,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/6C",
+      "rva": 23381344,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/6D",
+      "rva": 23381348,
+      "expected": "34000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "race_alias/6e",
+      "rva": 23381352,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/6F",
+      "rva": 23381356,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/70",
+      "rva": 23381360,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/71",
+      "rva": 23381364,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/72",
+      "rva": 23381368,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/73",
+      "rva": 23381372,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/74",
+      "rva": 23381376,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/75",
+      "rva": 23381380,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/76",
+      "rva": 23381384,
+      "expected": "2e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/78",
+      "rva": 23381392,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/79",
+      "rva": 23381396,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/7A",
+      "rva": 23381400,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/7B",
+      "rva": 23381404,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/7C",
+      "rva": 23381408,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/7D",
+      "rva": 23381412,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/7E",
+      "rva": 23381416,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/7F",
+      "rva": 23381420,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/80",
+      "rva": 23381424,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/81",
+      "rva": 23381428,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/82",
+      "rva": 23381432,
+      "expected": "34000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/83",
+      "rva": 23381436,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/84",
+      "rva": 23381440,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/85",
+      "rva": 23381444,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/87",
+      "rva": 23381452,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/89",
+      "rva": 23381460,
+      "expected": "2b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/8A",
+      "rva": 23381464,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/8B",
+      "rva": 23381468,
+      "expected": "34000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "race_alias/8c",
+      "rva": 23381472,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/8D",
+      "rva": 23381476,
+      "expected": "3c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/8F",
+      "rva": 23381484,
+      "expected": "33000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/90",
+      "rva": 23381488,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/91",
+      "rva": 23381492,
+      "expected": "3a000000",
+      "replacement": "1a000000"
+    },
+    {
+      "id": "font/92",
+      "rva": 23381496,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/93",
+      "rva": 23381500,
+      "expected": "37000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/94",
+      "rva": 23381504,
+      "expected": "32000000",
+      "replacement": "1a000000"
+    },
+    {
+      "id": "font/95",
+      "rva": 23381508,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/96",
+      "rva": 23381512,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/97",
+      "rva": 23381516,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/98",
+      "rva": 23381520,
+      "expected": "33000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/99",
+      "rva": 23381524,
+      "expected": "39000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/9A",
+      "rva": 23381528,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/9B",
+      "rva": 23381532,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "name_alias/cait",
+      "rva": 23381536,
+      "expected": "2d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/9D",
+      "rva": 23381540,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/9E",
+      "rva": 23381544,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/9F",
+      "rva": 23381548,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A0",
+      "rva": 23381552,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A1",
+      "rva": 23381556,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A3",
+      "rva": 23381564,
+      "expected": "2d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "race_alias/a4",
+      "rva": 23381568,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A5",
+      "rva": 23381572,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A6",
+      "rva": 23381576,
+      "expected": "29000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A7",
+      "rva": 23381580,
+      "expected": "2d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A8",
+      "rva": 23381584,
+      "expected": "2b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A9",
+      "rva": 23381588,
+      "expected": "28000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/AA",
+      "rva": 23381592,
+      "expected": "31000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/AB",
+      "rva": 23381596,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/AC",
+      "rva": 23381600,
+      "expected": "2f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/AD",
+      "rva": 23381604,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/B0",
+      "rva": 23381616,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/B1",
+      "rva": 23381620,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/B2",
+      "rva": 23381624,
+      "expected": "20000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/CF",
+      "rva": 23381740,
+      "expected": "2c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/D1",
+      "rva": 23381748,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/D2",
+      "rva": 23381752,
+      "expected": "35000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/D7",
+      "rva": 23381772,
+      "expected": "2c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/D8",
+      "rva": 23381776,
+      "expected": "2c000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/DD",
+      "rva": 23381796,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/DE",
+      "rva": 23381800,
+      "expected": "30000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE0",
+      "rva": 23381936,
+      "expected": "18000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE1",
+      "rva": 23381940,
+      "expected": "18000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE2",
+      "rva": 23381944,
+      "expected": "0f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE3",
+      "rva": 23381948,
+      "expected": "10000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE4",
+      "rva": 23381952,
+      "expected": "10000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE5",
+      "rva": 23381956,
+      "expected": "2b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE6",
+      "rva": 23381960,
+      "expected": "10000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE7",
+      "rva": 23381964,
+      "expected": "1e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE8",
+      "rva": 23381968,
+      "expected": "19000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAE9",
+      "rva": 23381972,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF1",
+      "rva": 23382004,
+      "expected": "3a000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF2",
+      "rva": 23382008,
+      "expected": "34000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF3",
+      "rva": 23382012,
+      "expected": "38000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF4",
+      "rva": 23382016,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF5",
+      "rva": 23382020,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF6",
+      "rva": 23382024,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF7",
+      "rva": 23382028,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF8",
+      "rva": 23382032,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAFA",
+      "rva": 23382040,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAFB",
+      "rva": 23382044,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAFC",
+      "rva": 23382048,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAFD",
+      "rva": 23382052,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAFE",
+      "rva": 23382056,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE0",
+      "rva": 23382064,
+      "expected": "24000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE1",
+      "rva": 23382068,
+      "expected": "26000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE2",
+      "rva": 23382072,
+      "expected": "24000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE3",
+      "rva": 23382076,
+      "expected": "26000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE4",
+      "rva": 23382080,
+      "expected": "25000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE5",
+      "rva": 23382084,
+      "expected": "21000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE6",
+      "rva": 23382088,
+      "expected": "24000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE7",
+      "rva": 23382092,
+      "expected": "23000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE8",
+      "rva": 23382096,
+      "expected": "0e000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCE9",
+      "rva": 23382100,
+      "expected": "19000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF1",
+      "rva": 23382132,
+      "expected": "1b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF2",
+      "rva": 23382136,
+      "expected": "21000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF3",
+      "rva": 23382140,
+      "expected": "1f000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF4",
+      "rva": 23382144,
+      "expected": "24000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF5",
+      "rva": 23382148,
+      "expected": "25000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF6",
+      "rva": 23382152,
+      "expected": "36000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF7",
+      "rva": 23382156,
+      "expected": "24000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCF8",
+      "rva": 23382160,
+      "expected": "25000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCFA",
+      "rva": 23382168,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCFB",
+      "rva": 23382172,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCFC",
+      "rva": 23382176,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCFD",
+      "rva": 23382180,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FCFE",
+      "rva": 23382184,
+      "expected": "00000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb20",
+      "rva": 23382304,
+      "expected": "6b6d696f71a5a7a9abad",
+      "replacement": "4e6444925028986008a6"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb2a",
+      "rva": 23382314,
+      "expected": "4b4d4f51530b0d0f1113",
+      "replacement": "520b1a07131b80460d24"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb34",
+      "rva": 23382324,
+      "expected": "5557595b5d1517191b1d",
+      "replacement": "0f2a8b7c716c210c53a9"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb3e",
+      "rva": 23382334,
+      "expected": "5f616365671f21232527",
+      "replacement": "12a01e115543812d7084"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb48",
+      "rva": 23382344,
+      "expected": "737577797b3f3f3f3fd1",
+      "replacement": "ab735187b04867404b5d"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb52",
+      "rva": 23382354,
+      "expected": "41434547490103050709",
+      "replacement": "1f18147b2706098d4c85"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb5c",
+      "rva": 23382364,
+      "expected": "7d7f8183852a2c2e3032",
+      "replacement": "9a7e222b0102030a0e15"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb66",
+      "rva": 23382374,
+      "expected": "9193959fa1a39d3f3d3e",
+      "replacement": "17191c1d202325292c2e"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb70",
+      "rva": 23382384,
+      "expected": "87898b8d8f979b99aeaf",
+      "replacement": "2f3031323d3e41424547"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb7a",
+      "rva": 23382394,
+      "expected": "6a6c686e70a4a6a8aaac",
+      "replacement": "b4b5b6b7b8b9babbbcbd"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb84",
+      "rva": 23382404,
+      "expected": "4a4c4e50520a0c0e1012",
+      "replacement": "bebfc0c1c2c3c4c5c6c7"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb8e",
+      "rva": 23382414,
+      "expected": "5456585a5c1416181a1c",
+      "replacement": "c8c9cacbcccd33343536"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bb98",
+      "rva": 23382424,
+      "expected": "5e606264661e20222426",
+      "replacement": "3738393a3b3c3fb3e1d4"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bba2",
+      "rva": 23382434,
+      "expected": "727476787ad7d8dfe0d0",
+      "replacement": "d5aeafb4b5b6b7b8b9ba"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bbac",
+      "rva": 23382444,
+      "expected": "40424446480002040608",
+      "replacement": "bbbcbdbebfc0c1c2c3c4"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bbb6",
+      "rva": 23382454,
+      "expected": "7c7e808284292b2d2f31",
+      "replacement": "c5c6c7c8c9cacbcccd33"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bbc0",
+      "rva": 23382464,
+      "expected": "9092949ea0a29c28ced2",
+      "replacement": "3435363738393a3b3c3f"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164bbca",
+      "rva": 23382474,
+      "expected": "86888a8c8e969a98d5d4",
+      "replacement": "b3e1d4d5aeafb4b5b6b7"
+    },
+    {
+      "id": "native/name_grid_symbols",
+      "rva": 23382484,
+      "expected": "b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccd3fb2dbdc333435363738393a3b3ccfd33f3fd63f3fd9dae63f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f",
+      "replacement": "333435363738393a3b3caeaf0410d5b3d4d3d69194e2d9da3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f"
+    },
+    {
+      "id": "chocobo_rival_prefix/00",
+      "rva": 23383120,
+      "expected": "0c0a000000000000",
+      "replacement": "1f0b000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/01",
+      "rva": 23383128,
+      "expected": "143f000000000000",
+      "replacement": "7c3f000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/02",
+      "rva": 23383136,
+      "expected": "5498000000000000",
+      "replacement": "ad3f000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/03",
+      "rva": 23383144,
+      "expected": "1e6c000000000000",
+      "replacement": "0706000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/04",
+      "rva": 23383152,
+      "expected": "6486000000000000",
+      "replacement": "4513000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/05",
+      "rva": 23383160,
+      "expected": "406c000000000000",
+      "replacement": "0f06000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/06",
+      "rva": 23383168,
+      "expected": "046c000000000000",
+      "replacement": "c93f000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/07",
+      "rva": 23383176,
+      "expected": "7e58000000000000",
+      "replacement": "7b1c000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/08",
+      "rva": 23383184,
+      "expected": "7e26000000000000",
+      "replacement": "7b54000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/09",
+      "rva": 23383192,
+      "expected": "7e74000000000000",
+      "replacement": "7b18000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/10",
+      "rva": 23383200,
+      "expected": "820a000000000000",
+      "replacement": "680b000000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/11",
+      "rva": 23383208,
+      "expected": "5468580000000000",
+      "replacement": "464b1c0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/12",
+      "rva": 23383216,
+      "expected": "1ed04e0000000000",
+      "replacement": "075a3f0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/13",
+      "rva": 23383224,
+      "expected": "1e984e0000000000",
+      "replacement": "fbdb5a0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/14",
+      "rva": 23383232,
+      "expected": "626c980000000000",
+      "replacement": "59fb340000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/15",
+      "rva": 23383240,
+      "expected": "644e7a0000000000",
+      "replacement": "455aa00000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/16",
+      "rva": 23383248,
+      "expected": "24028a0000000000",
+      "replacement": "7afa6e0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/17",
+      "rva": 23383256,
+      "expected": "726c580000000000",
+      "replacement": "1a061c0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/18",
+      "rva": 23383264,
+      "expected": "7ad0580000000000",
+      "replacement": "a01c3f0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/19",
+      "rva": 23383272,
+      "expected": "319c2d0000000000",
+      "replacement": "a43f3f0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/20",
+      "rva": 23383280,
+      "expected": "7c6c800000000000",
+      "replacement": "1bfa5f0000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/21",
+      "rva": 23383288,
+      "expected": "7c1e800000000000",
+      "replacement": "1bfba50000000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/22",
+      "rva": 23383296,
+      "expected": "6a984e8a00000000",
+      "replacement": "fc864e3f00000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/23",
+      "rva": 23383304,
+      "expected": "6cd016d000000000",
+      "replacement": "06093f3f00000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/24",
+      "rva": 23383312,
+      "expected": "688a668600000000",
+      "replacement": "fb09591300000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/25",
+      "rva": 23383320,
+      "expected": "0e8cd06600000000",
+      "replacement": "1776065900000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/26",
+      "rva": 23383328,
+      "expected": "58d029d000000000",
+      "replacement": "fca3fa0300000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/27",
+      "rva": 23383336,
+      "expected": "2686129800000000",
+      "replacement": "547dfae700000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/28",
+      "rva": 23383344,
+      "expected": "406c29d000000000",
+      "replacement": "0f06fa0300000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/29",
+      "rva": 23383352,
+      "expected": "7c585ed000000000",
+      "replacement": "1b1ca93f00000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/30",
+      "rva": 23383360,
+      "expected": "7c9c4e5800000000",
+      "replacement": "fc1b1c3f00000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/31",
+      "rva": 23383368,
+      "expected": "7e585ed000000000",
+      "replacement": "7b1ca93f00000000"
+    },
+    {
+      "id": "chocobo_rival_prefix/32",
+      "rva": 23383376,
+      "expected": "84d05ed000000000",
+      "replacement": "55a93f3f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/00",
+      "rva": 23383392,
+      "expected": "12d0000000000000",
+      "replacement": "123f000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/01",
+      "rva": 23383400,
+      "expected": "5698000000000000",
+      "replacement": "2f3f000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/02",
+      "rva": 23383408,
+      "expected": "2458000000000000",
+      "replacement": "7a1c000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/03",
+      "rva": 23383416,
+      "expected": "6698000000000000",
+      "replacement": "fc61000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/04",
+      "rva": 23383424,
+      "expected": "7a98000000000000",
+      "replacement": "fa78000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/05",
+      "rva": 23383432,
+      "expected": "4098000000000000",
+      "replacement": "2b3f000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/06",
+      "rva": 23383440,
+      "expected": "820e000000000000",
+      "replacement": "6817000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/07",
+      "rva": 23383448,
+      "expected": "8458000000000000",
+      "replacement": "551c000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/08",
+      "rva": 23383456,
+      "expected": "8698000000000000",
+      "replacement": "fa29000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/09",
+      "rva": 23383464,
+      "expected": "8e98000000000000",
+      "replacement": "fbf2000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/10",
+      "rva": 23383472,
+      "expected": "9698000000000000",
+      "replacement": "fa7d000000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/11",
+      "rva": 23383480,
+      "expected": "4c980e0000000000",
+      "replacement": "fe193f0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/12",
+      "rva": 23383488,
+      "expected": "10d0160000000000",
+      "replacement": "2306090000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/13",
+      "rva": 23383496,
+      "expected": "585ed00000000000",
+      "replacement": "1c6a3f0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/14",
+      "rva": 23383504,
+      "expected": "1a9c660000000000",
+      "replacement": "6d593f0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/15",
+      "rva": 23383512,
+      "expected": "5c688a0000000000",
+      "replacement": "81fb090000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/16",
+      "rva": 23383520,
+      "expected": "1e98580000000000",
+      "replacement": "fd4a1c0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/17",
+      "rva": 23383528,
+      "expected": "2d88980000000000",
+      "replacement": "8cfafe0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/18",
+      "rva": 23383536,
+      "expected": "319c2d0000000000",
+      "replacement": "a43f3f0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/19",
+      "rva": 23383544,
+      "expected": "7c746a0000000000",
+      "replacement": "1b180d0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/20",
+      "rva": 23383552,
+      "expected": "866c660000000000",
+      "replacement": "1306590000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/21",
+      "rva": 23383560,
+      "expected": "88980e0000000000",
+      "replacement": "fb8e3f0000000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/22",
+      "rva": 23383568,
+      "expected": "6e9c4e5800000000",
+      "replacement": "fc9f1c3f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/23",
+      "rva": 23383576,
+      "expected": "12d012d000000000",
+      "replacement": "12123f3f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/24",
+      "rva": 23383584,
+      "expected": "1e6c70d000000000",
+      "replacement": "07062d3f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/25",
+      "rva": 23383592,
+      "expected": "5e6c5e9800000000",
+      "replacement": "6a06fb4e00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/26",
+      "rva": 23383600,
+      "expected": "1e9854d000000000",
+      "replacement": "fd4a213f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/27",
+      "rva": 23383608,
+      "expected": "646c70d000000000",
+      "replacement": "45062d3f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/28",
+      "rva": 23383616,
+      "expected": "644e744a00000000",
+      "replacement": "455a186e00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/29",
+      "rva": 23383624,
+      "expected": "04889c1600000000",
+      "replacement": "fa18140900000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/30",
+      "rva": 23383632,
+      "expected": "828488d000000000",
+      "replacement": "6855143f00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/31",
+      "rva": 23383640,
+      "expected": "8a988a9800000000",
+      "replacement": "fd5bfd5b00000000"
+    },
+    {
+      "id": "chocobo_rival_suffix/32",
+      "rva": 23383648,
+      "expected": "8c562d8e00000000",
+      "replacement": "76279d1100000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164c068",
+      "rva": 23383656,
+      "expected": "0e88980e8898e7dd537b60a252089be73f60a252096975e73f6d8d8b4b6dafdeff",
+      "replacement": "17fa1e17fa1ee705063ffa14844319e73f1b51820ee73f771541af05ff00000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164c0d0",
+      "rva": 23383760,
+      "expected": "0e88980e8898e7dd6d4f63afdee73f3f3f3f3f3fe73f3f3f3f3f3fff",
+      "replacement": "17fa1e17fa1ee7fba23ffa45afe73f3f3f3f3f3fe73f3f3f3f3f3fff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164c0f8",
+      "rva": 23383800,
+      "expected": "16a274d0e7dd5587013d0e9c006c3d6a24a67058aee73f7e9c260a8aaeaedeff",
+      "replacement": "7018e70578fc1e85103ffdd38006103f0dfa282d1caee73f7b540b5faeae05ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0164c118",
+      "rva": 23383832,
+      "expected": "dd974b897d599dafdee8ddfac20bfa86835f873d599d2a1f4b25e73ffcab36fb911f9d5ffa3afa81aedee8dd974b99736d2557a36979abdeff",
+      "replacement": "059b620caf05e805fad23ffb28183f9bfa7349e73ffa2d243ffccdfaa6493f1ffa02ae05e805555f6209af05ff000000000000000000000000"
+    },
+    {
+      "id": "native/magic_mp_cost_jp",
+      "rva": 23383916,
+      "expected": "fa98fbe2c0c3ff",
+      "replacement": "81fa003fc0c3ff"
+    },
+    {
+      "id": "native-menu-copy/01663c1e",
+      "rva": 23480862,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01663c40",
+      "rva": 23480896,
+      "expected": "6a6c6480fb0fff",
+      "replacement": "0d06fa9dfa57ff"
+    },
+    {
+      "id": "native-menu-copy/01663c62",
+      "rva": 23480930,
+      "expected": "7c64886afb0fff",
+      "replacement": "1b45140dfa57ff"
+    },
+    {
+      "id": "native-menu-copy/01663e60",
+      "rva": 23481440,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/0166476f",
+      "rva": 23483759,
+      "expected": "958f19fb0fff",
+      "replacement": "2cfa1163ff00"
+    },
+    {
+      "id": "native-menu-copy/01664d62",
+      "rva": 23485282,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01664d84",
+      "rva": 23485316,
+      "expected": "6a6c6480fb0fff",
+      "replacement": "0d06fa9dfa57ff"
+    },
+    {
+      "id": "native-menu-copy/016651e6",
+      "rva": 23486438,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01665318",
+      "rva": 23486744,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01665a66",
+      "rva": 23488614,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01666192",
+      "rva": 23490450,
+      "expected": "48648a56a29c2dff",
+      "replacement": "73fc393ffdc1ff00"
+    },
+    {
+      "id": "native-menu-copy/0166643a",
+      "rva": 23491130,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/0166645c",
+      "rva": 23491164,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/0166647e",
+      "rva": 23491198,
+      "expected": "6a6c6480fb0fff",
+      "replacement": "0d06fa9dfa57ff"
+    },
+    {
+      "id": "native-menu-copy/0166689c",
+      "rva": 23492252,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/016668be",
+      "rva": 23492286,
+      "expected": "6a6c6480fb0fff",
+      "replacement": "0d06fa9dfa57ff"
+    },
+    {
+      "id": "native-menu-copy/0166746e",
+      "rva": 23495278,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01667cf4",
+      "rva": 23497460,
+      "expected": "fa34fa67fb0fff",
+      "replacement": "481ffa57ff0000"
+    },
+    {
+      "id": "native-menu-copy/01667d16",
+      "rva": 23497494,
+      "expected": "6a6c6480fb0fff",
+      "replacement": "0d06fa9dfa57ff"
+    },
+    {
+      "id": "native-menu-copy/01667d38",
+      "rva": 23497528,
+      "expected": "7c64886afb0fff",
+      "replacement": "1b45140dfa57ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668870",
+      "rva": 23500400,
+      "expected": "4e866826ff00000000000000",
+      "replacement": "4e134b54ff00000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0166887c",
+      "rva": 23500412,
+      "expected": "008c9c66ff00000000000000",
+      "replacement": "807659ff0000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668888",
+      "rva": 23500424,
+      "expected": "64a644a4ff00000000000000",
+      "replacement": "6444ff000000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668894",
+      "rva": 23500436,
+      "expected": "6e6a8858ff00000000000000",
+      "replacement": "0e0c141cff00000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/016688a0",
+      "rva": 23500448,
+      "expected": "8c9c26e6ff00000000000000",
+      "replacement": "7654e6ff0000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/016688ac",
+      "rva": 23500460,
+      "expected": "9244a6ff0000000000000000",
+      "replacement": "924cff000000000000000000"
+    },
+    {
+      "id": "native-menu-copy/016688b8",
+      "rva": 23500472,
+      "expected": "509c66ce56d0ff",
+      "replacement": "9c5927ff000000"
+    },
+    {
+      "id": "native-menu-copy/016688c4",
+      "rva": 23500484,
+      "expected": "28a6985a9866ff",
+      "replacement": "289859ff000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/016688d0",
+      "rva": 23500496,
+      "expected": "5626ff000000000000000000",
+      "replacement": "2754ff000000000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/016688dc",
+      "rva": 23500508,
+      "expected": "4e866826ff00000000000000",
+      "replacement": "4e134b54ff00000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/016688e8",
+      "rva": 23500520,
+      "expected": "5a44a68e58ff000000000000",
+      "replacement": "304c111cff00000000000000"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668924",
+      "rva": 23500580,
+      "expected": "60a2520834ff",
+      "replacement": "fa14844334ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0166892a",
+      "rva": 23500586,
+      "expected": "60a2520835ff",
+      "replacement": "fa14844335ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668930",
+      "rva": 23500592,
+      "expected": "60a2520836ff",
+      "replacement": "fa14844336ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668936",
+      "rva": 23500598,
+      "expected": "60a2520837ff",
+      "replacement": "fa14844337ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/0166893c",
+      "rva": 23500604,
+      "expected": "60a2520838ff",
+      "replacement": "fa14844338ff"
+    },
+    {
+      "id": "binary_native_encoded/FFVII.exe/01668942",
+      "rva": 23500610,
+      "expected": "60a2520839ff",
+      "replacement": "fa14844339ff"
+    },
+    {
+      "id": "font/B5",
+      "rva": 23381636,
+      "expected": "29000000",
+      "replacement": "24000000"
+    },
+    {
+      "id": "font/BE",
+      "rva": 23381672,
+      "expected": "2b000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/CE",
+      "rva": 23381736,
+      "expected": "24000000",
+      "replacement": "1f000000"
+    },
+    {
+      "id": "font/D4",
+      "rva": 23381760,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/AE",
+      "rva": 23381608,
+      "expected": "1e000000",
+      "replacement": "1a000000"
+    },
+    {
+      "id": "font/CB",
+      "rva": 23381724,
+      "expected": "2f000000",
+      "replacement": "29000000"
+    },
+    {
+      "id": "font/C6",
+      "rva": 23381704,
+      "expected": "2b000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/00",
+      "rva": 23380912,
+      "expected": "3b000000",
+      "replacement": "38000000"
+    },
+    {
+      "id": "font/D5",
+      "rva": 23381764,
+      "expected": "1e000000",
+      "replacement": "1a000000"
+    },
+    {
+      "id": "font/B6",
+      "rva": 23381640,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/D9",
+      "rva": 23381780,
+      "expected": "40000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/37",
+      "rva": 23381132,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/33",
+      "rva": 23381116,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/D3",
+      "rva": 23381756,
+      "expected": "39000000",
+      "replacement": "32000000"
+    },
+    {
+      "id": "font/C4",
+      "rva": 23381696,
+      "expected": "34000000",
+      "replacement": "2d000000"
+    },
+    {
+      "id": "font/E1",
+      "rva": 23381812,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/C7",
+      "rva": 23381708,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/3C",
+      "rva": 23381152,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/3B",
+      "rva": 23381148,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/E2",
+      "rva": 23381816,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/C9",
+      "rva": 23381716,
+      "expected": "2f000000",
+      "replacement": "29000000"
+    },
+    {
+      "id": "font/C2",
+      "rva": 23381688,
+      "expected": "33000000",
+      "replacement": "2c000000"
+    },
+    {
+      "id": "font/DA",
+      "rva": 23381784,
+      "expected": "36000000",
+      "replacement": "2f000000"
+    },
+    {
+      "id": "font/C0",
+      "rva": 23381680,
+      "expected": "35000000",
+      "replacement": "2e000000"
+    },
+    {
+      "id": "font/36",
+      "rva": 23381128,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/56",
+      "rva": 23381256,
+      "expected": "37000000",
+      "replacement": "34000000"
+    },
+    {
+      "id": "font/DF",
+      "rva": 23381804,
+      "expected": "2a000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/B4",
+      "rva": 23381632,
+      "expected": "30000000",
+      "replacement": "2a000000"
+    },
+    {
+      "id": "font/26",
+      "rva": 23381064,
+      "expected": "28000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/88",
+      "rva": 23381456,
+      "expected": "28000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/CC",
+      "rva": 23381728,
+      "expected": "2d000000",
+      "replacement": "27000000"
+    },
+    {
+      "id": "font/CD",
+      "rva": 23381732,
+      "expected": "2d000000",
+      "replacement": "27000000"
+    },
+    {
+      "id": "font/C8",
+      "rva": 23381712,
+      "expected": "2b000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/39",
+      "rva": 23381140,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/C1",
+      "rva": 23381684,
+      "expected": "2b000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/CA",
+      "rva": 23381720,
+      "expected": "3d000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/BF",
+      "rva": 23381676,
+      "expected": "23000000",
+      "replacement": "1e000000"
+    },
+    {
+      "id": "font/58",
+      "rva": 23381264,
+      "expected": "35000000",
+      "replacement": "32000000"
+    },
+    {
+      "id": "font/D6",
+      "rva": 23381768,
+      "expected": "32000000",
+      "replacement": "2c000000"
+    },
+    {
+      "id": "font/E0",
+      "rva": 23381808,
+      "expected": "2c000000",
+      "replacement": "26000000"
+    },
+    {
+      "id": "font/35",
+      "rva": 23381124,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/66",
+      "rva": 23381320,
+      "expected": "27000000",
+      "replacement": "24000000"
+    },
+    {
+      "id": "font/B3",
+      "rva": 23381628,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/B8",
+      "rva": 23381648,
+      "expected": "27000000",
+      "replacement": "22000000"
+    },
+    {
+      "id": "font/08",
+      "rva": 23380944,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/A2",
+      "rva": 23381560,
+      "expected": "2a000000",
+      "replacement": "27000000"
+    },
+    {
+      "id": "font/DC",
+      "rva": 23381792,
+      "expected": "2d000000",
+      "replacement": "2a000000"
+    },
+    {
+      "id": "font/3A",
+      "rva": 23381144,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/C3",
+      "rva": 23381692,
+      "expected": "29000000",
+      "replacement": "24000000"
+    },
+    {
+      "id": "font/BA",
+      "rva": 23381656,
+      "expected": "30000000",
+      "replacement": "2a000000"
+    },
+    {
+      "id": "font/8E",
+      "rva": 23381480,
+      "expected": "30000000",
+      "replacement": "2d000000"
+    },
+    {
+      "id": "font/E6",
+      "rva": 23381832,
+      "expected": "40000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/34",
+      "rva": 23381120,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/DB",
+      "rva": 23381788,
+      "expected": "2e000000",
+      "replacement": "2b000000"
+    },
+    {
+      "id": "font/D0",
+      "rva": 23381744,
+      "expected": "38000000",
+      "replacement": "35000000"
+    },
+    {
+      "id": "font/86",
+      "rva": 23381448,
+      "expected": "35000000",
+      "replacement": "32000000"
+    },
+    {
+      "id": "font/B7",
+      "rva": 23381644,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/38",
+      "rva": 23381136,
+      "expected": "2e000000",
+      "replacement": "28000000"
+    },
+    {
+      "id": "font/AF",
+      "rva": 23381612,
+      "expected": "2a000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/BB",
+      "rva": 23381660,
+      "expected": "2b000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/BC",
+      "rva": 23381664,
+      "expected": "1a000000",
+      "replacement": "17000000"
+    },
+    {
+      "id": "font/BD",
+      "rva": 23381668,
+      "expected": "20000000",
+      "replacement": "1c000000"
+    },
+    {
+      "id": "font/C5",
+      "rva": 23381700,
+      "expected": "2b000000",
+      "replacement": "25000000"
+    },
+    {
+      "id": "font/B9",
+      "rva": 23381652,
+      "expected": "26000000",
+      "replacement": "21000000"
+    },
+    {
+      "id": "font/15",
+      "rva": 23380996,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/18",
+      "rva": 23381008,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/1E",
+      "rva": 23381032,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/1F",
+      "rva": 23381036,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/22",
+      "rva": 23381048,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/25",
+      "rva": 23381060,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/2E",
+      "rva": 23381096,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/54",
+      "rva": 23381248,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/5B",
+      "rva": 23381276,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/77",
+      "rva": 23381388,
+      "expected": "3b000000",
+      "replacement": "33000000"
+    },
+    {
+      "id": "font/FAF9",
+      "rva": 23382036,
+      "expected": "00000000",
+      "replacement": "18000000"
+    },
+    {
+      "id": "font/3F",
+      "rva": 23381164,
+      "expected": "31000000",
+      "replacement": "1b000000"
+    }
+  ],
+  "name_display": {
+    "mapper_rva": 258208,
+    "mapper_expected": "85c9750333c0c38bc1488d15609f6f018bc948c1e90c488b14ca4885d2740925ff0f00004803c2c3488d05319c6f01c3",
+    "page_table_rva": 24350736,
+    "save_address": 14417208,
+    "aliases": [
+      {
+        "canonical": "fb27",
+        "display": "4e"
+      },
+      {
+        "canonical": "fabb",
+        "display": "64"
+      },
+      {
+        "canonical": "fa19",
+        "display": "44"
+      },
+      {
+        "canonical": "fa15",
+        "display": "92"
+      },
+      {
+        "canonical": "fbe2",
+        "display": "50"
+      },
+      {
+        "canonical": "fba9",
+        "display": "28"
+      },
+      {
+        "canonical": "fba0",
+        "display": "98"
+      },
+      {
+        "canonical": "fa10",
+        "display": "60"
+      },
+      {
+        "canonical": "fa6f",
+        "display": "08"
+      },
+      {
+        "canonical": "fa83",
+        "display": "a6"
+      },
+      {
+        "canonical": "fa14",
+        "display": "52"
+      },
+      {
+        "canonical": "facc",
+        "display": "9c"
+      }
+    ]
+  },
+  "reward_toggle": {
+    "scene_path": "ff7\\workingdir\\data\\lang-ja\\battle\\scene.bin",
+    "normal_file": "scene_normal.bin",
+    "normal_sha256": "0bc14b40671427cc70a9d94a36268c93142a866aec6611b4b7f7828333143654",
+    "triple_file": "scene_triple.bin",
+    "triple_sha256": "01a0b7a9bb2cc790fb9cfaf766d710adc883cd2836d052befd7924a6900fb54f",
+    "flag_rva": 34141498
+  }
+}

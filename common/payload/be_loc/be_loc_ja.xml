@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<InternText>
+
+<text id="PRESS_ANY_BUTTON">아무 버튼이나 누르세요</text>
+
+<text id="SELECT_USER">%s(으)로 재연결하여 재개하거나, %s(으)로 타이틀 화면으로 돌아가 주십시오.
+저장되지 않은 진행 상황은 파기됩니다.</text>
+<text id="SELECT_USER_CHOICE_A">타이틀 화면으로 돌아갑니다</text>
+<text id="SELECT_USER_CHOICE_B">재연결해 주십시오</text>
+
+<text id="SELECT_GAMEPAD_1">재개하려면 아무 버튼이나 눌러 주십시오.</text>
+<text id="SELECT_GAMEPAD_2">컨트롤러를 선택해 주십시오.</text>
+
+<text id="SAVE_BROKEN_DATA">세이브 데이터가 손상되어 로드할 수 없습니다.</text>
+<text id="SAVE_DELETE_BROKEN_DATA">세이브 데이터를 삭제합니다.</text>
+
+
+<text id="AUTHENTICATION_SIGNING">로그인 중…</text>
+<text id="SAVESYSTEM_INITIALIZING">세이브 시스템 초기화 중…</text>
+<text id="SAVESYSTEM_INITIALIZED">세이브 시스템을 초기화했습니다</text>
+
+</InternText>

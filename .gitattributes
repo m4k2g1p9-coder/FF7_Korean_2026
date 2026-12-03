@@ -1,0 +1,2 @@
+common/payload/ff7/workingdir/data/field/jfleve.lgp filter=lfs diff=lfs merge=lfs -text
+common/payload/ff7/workingdir/data/lang-ja/movies/ending2.avi filter=lfs diff=lfs merge=lfs -text
