@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "image_size": 34775040,
+  "target": "FFVII.exe",
+  "cave": {
+    "size": 8192,
+    "data_offset": 4096,
+    "code_hex": "84c074494863050000000083f8027539833d00000000027409833d00000000047527488d1c5b48031d000000004889d883e0014889050000000048d1fb48630500000000e900000000480fafd8e900000000",
+    "relocs": [
+      {
+        "offset": 7,
+        "next_offset": 11,
+        "target_rva": 24316832
+      },
+      {
+        "offset": 18,
+        "next_offset": 23,
+        "target_rva": 34141508
+      },
+      {
+        "offset": 27,
+        "next_offset": 32,
+        "target_rva": 34141508
+      },
+      {
+        "offset": 41,
+        "next_offset": 45,
+        "cave_offset": 4096
+      },
+      {
+        "offset": 54,
+        "next_offset": 58,
+        "cave_offset": 4096
+      },
+      {
+        "offset": 64,
+        "next_offset": 68,
+        "target_rva": 24316832
+      },
+      {
+        "offset": 69,
+        "next_offset": 73,
+        "target_rva": 308296
+      },
+      {
+        "offset": 78,
+        "next_offset": 82,
+        "target_rva": 308296
+      }
+    ]
+  },
+  "patches": [
+    {
+      "id": "field15_clock",
+      "rva": 308281,
+      "expected": "84c0740b4863055c576e01",
+      "replacement": "e900000000909090909090",
+      "entry_offset": 0,
+      "note": "배속 상태 2이면서 게임 모드 2(필드) 또는 4(월드맵)일 때 공용 시계 배율을 2 대신 1.5로 한다. 나머지는 원래대로."
+    }
+  ],
+  "anchors": [
+    {
+      "rva": 308276,
+      "expected": "e8e7ce5201"
+    },
+    {
+      "rva": 308292,
+      "expected": "480fafd8488b1541e2fe014803d348"
+    }
+  ]
+}

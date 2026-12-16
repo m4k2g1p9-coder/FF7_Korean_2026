@@ -1235,8 +1235,8 @@
     },
     {
       "path": "KoreanLauncher.exe",
-      "target_sha256": "126ba07e5519faf029a8e610c9748949aec23c888cc6799f99ec035fb9004924",
-      "target_size": 46592
+      "target_sha256": "fb2f861d4884fb0ad430518b73a1a2d5033a7286c80617070974d233a67e4f7e",
+      "target_size": 60416
     },
     {
       "path": "runtime.json",

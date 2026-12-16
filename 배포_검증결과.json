@@ -1,17 +1,17 @@
 {
-  "version": "2026-11-21",
+  "version": "v1.10",
   "profiles": {
     "steam": {
       "game_files": 203,
       "support_files": 7,
       "all_matched_local_targets": true,
-      "manifest_sha256": "9a099670bbfb3dab736cc440f3adeb3299b004b18262dc76b918d14352d4e8eb"
+      "manifest_sha256": "3003b2a9674a7670ff8d582666fa82537d6b6bbba253b8a8fb8be4b60be98876"
     },
     "gog": {
       "game_files": 203,
       "support_files": 7,
       "all_matched_local_targets": true,
-      "manifest_sha256": "154e7407a0cdb5f963f6a79bcc9795a2c95b201c7bc1ecee2e94e404d7e62150"
+      "manifest_sha256": "250839ba2f8e835ac26afe6703fa08563340ec20354242dc7c0b1657c71d230f"
     }
   },
   "installer_self_test": true,
@@ -39,6 +39,7 @@
     "schema_absent_scope_rejections"
   ],
   "battle_2x_runtime_measurement": false,
+  "field_speed_2x_x1_5": {"steam_runtime_measured": true, "field_ratio_2x": 1.48, "field_ratio_3x": 1.94, "worldmap_clock_ratio_2x": 1.5, "gog_runtime_measured": false, "launcher_self_tests_match_original": true},
   "fixes": [
     "ff7/workingdir/data/layout_pc/keyboard/jp/UI_HUD_Screenkeyboard_Text_01.png",
     "ff7/workingdir/data/layout_pc/keyboard/jp/UI_HUD_Screenkeyboard_Text_02.png",
