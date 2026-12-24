@@ -900,7 +900,7 @@ namespace IndependentFF7Patch
             TableLayoutPanel panel = new TableLayoutPanel { Dock = DockStyle.Fill, RowCount = 4, ColumnCount = 1, Padding = new Padding(14) };
             panel.RowStyles.Add(new RowStyle(SizeType.AutoSize)); panel.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             panel.RowStyles.Add(new RowStyle(SizeType.AutoSize)); panel.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-            panel.Controls.Add(new Label { AutoSize = true, Text = "FFVII 2026 Steam/GOG x64 지원 빌드\r\n설치 폴더 경로를 입력하거나 실행파일을 선택하세요. 실행파일로 Steam/GOG판을 자동 구분합니다." });
+            panel.Controls.Add(new Label { AutoSize = true, Text = "FFVII 2026 Steam/GOG x64 지원 빌드\r\nSteam 설치 폴더를 먼저 찾고, 없으면 직접 고릅니다(경로 입력 또는 실행파일 선택).\r\n실행파일로 Steam/GOG판을 자동 구분합니다." });
             FlowLayoutPanel pick = new FlowLayoutPanel { Dock = DockStyle.Fill, AutoSize = true }; pick.Controls.Add(path); pick.Controls.Add(browse); panel.Controls.Add(pick);
             FlowLayoutPanel actions = new FlowLayoutPanel { Dock = DockStyle.Fill, AutoSize = true }; actions.Controls.Add(check); actions.Controls.Add(install); actions.Controls.Add(restore); panel.Controls.Add(actions); panel.Controls.Add(output); Controls.Add(panel);
             browse.Click += delegate
@@ -917,6 +917,9 @@ namespace IndependentFF7Patch
             check.Click += delegate { CheckCompatibility(); };
             install.Click += delegate { Run(true); }; restore.Click += delegate { Run(false); };
             FormClosing += delegate(object sender, FormClosingEventArgs e) { if (busy) { e.Cancel = true; Log("트랜잭션 완료/롤백을 기다려 주세요."); } };
+            string found = Compatibility.FindSteamGame();
+            if (found.Length != 0) { path.Text = found; Log("Steam 설치 폴더를 자동으로 찾았습니다: " + found); }
+            else Log("Steam 설치 폴더를 찾지 못했습니다. '게임 실행파일 선택'을 누르거나 게임 폴더 경로를 직접 입력하세요.");
         }
         private void Log(string message)
         {

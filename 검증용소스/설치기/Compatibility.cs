@@ -14,6 +14,44 @@ namespace IndependentFF7Patch {
    string p=Program.Relative(path);
    return Program.Eq(p,"FFVII_LAUNCHER.exe")||Program.Eq(p,"ja\\FFVII_LAUNCHER.resources.dll");
   }
+  // 설치 창이 열릴 때 쓰는 Steam 설치 폴더 찾기. 레지스트리는 읽지 않는다. 찾지 못하면 빈 문자열.
+  internal const string SteamGameFolder="FINAL FANTASY VII Steam Edition";
+  internal static string FindSteamGame() {
+   try{return FindSteamGame(SteamCandidates());}catch(Exception){return "";}
+  }
+  internal static List<string> SteamCandidates() {
+   var list=new List<string>();
+   foreach(string variable in new[]{"ProgramFiles(x86)","ProgramFiles"}) {
+    string folder=Environment.GetEnvironmentVariable(variable);
+    if(!String.IsNullOrEmpty(folder))list.Add(Path.Combine(folder,"Steam"));
+   }
+   foreach(var drive in DriveInfo.GetDrives()) {
+    try {
+     if(drive.DriveType!=DriveType.Fixed||!drive.IsReady)continue;
+     foreach(string name in new[]{"Steam","SteamLibrary","Games\\Steam","Games\\SteamLibrary","Program Files (x86)\\Steam","Program Files\\Steam"})
+      list.Add(Path.Combine(drive.RootDirectory.FullName,name));
+    } catch(Exception) { }
+   }
+   return list;
+  }
+  internal static string FindSteamGame(IEnumerable<string> steamRoots) {
+   var queue=new Queue<string>(steamRoots);
+   var seen=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+   while(queue.Count>0) {
+    try {
+     string root=Path.GetFullPath(queue.Dequeue());
+     if(!seen.Add(root))continue;
+     string apps=Path.Combine(root,"steamapps");
+     string game=Path.Combine(Path.Combine(apps,"common"),SteamGameFolder);
+     if(File.Exists(Path.Combine(game,"FFVII.exe")))return game;
+     string vdf=Path.Combine(apps,"libraryfolders.vdf");
+     if(!File.Exists(vdf))continue;
+     foreach(System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(File.ReadAllText(vdf),"\"path\"\\s+\"([^\"]+)\""))
+      queue.Enqueue(m.Groups[1].Value.Replace("\\\\","\\"));
+    } catch(Exception) { }
+   }
+   return "";
+  }
   internal static string SelectRoot(string selection) {
    string p=Program.Full((selection??"").Trim().Trim('"'));
    if(File.Exists(Program.Io(p))) {
