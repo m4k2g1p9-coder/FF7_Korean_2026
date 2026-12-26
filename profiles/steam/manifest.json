@@ -5,7 +5,7 @@
     {
       "path": "FFVII_LAUNCHER.exe",
       "source_sha256": "b9cdad3629703883efc9d5c7427425cf6a8105746e674e4dd3df783b4f044aee",
-      "target_sha256": "e3d5ff3a6cd89f5cd498b86e74e2410f6f06c265492cf787f5aa6477ea96d190",
+      "target_sha256": "0b87677fad09fcb9ae2756e4421230f4989fea853b086a55f335739f7bd6d445",
       "target_size": 6504448
     },
     {
@@ -29,32 +29,32 @@
     {
       "path": "ff7/resources/ff7_1.02/ff7_ja",
       "source_sha256": "a3b652c8e70391b02b877ec9e53e0c6be48b18405c5cef673136e9923d72448c",
-      "target_sha256": "aee862c0d111579c61edf232d4f839cbaed111f85ab568afd922fecb22428e54",
+      "target_sha256": "f8f7671bae415244e8c229fa8c37d254768c0e7834e1ada8ed5d1442b9d96b01",
       "target_size": 5998580
     },
     {
       "path": "ff7/workingdir/data/field/jfleve.lgp",
       "source_sha256": "946893fa880750b29ed5bf53c9d986b1c9807275123a98be78d0ef1fb65df6a8",
-      "target_sha256": "a7d5de700659e67934c07edb6b5c488c84249f2bb3f13a5e9b6a91f01dca2b3e",
-      "target_size": 145367602
+      "target_sha256": "44bb05c3253c68855a2ebe6a03e3388baa17a3e624be6ad58e4ae19544300e6f",
+      "target_size": 135345935
     },
     {
       "path": "ff7/workingdir/data/lang-ja/battle/scene.bin",
       "source_sha256": "af1ed2f474e17fe874bc20e0bd8f2e6597befb9ad2536bf41251af61de6f499a",
-      "target_sha256": "0bc14b40671427cc70a9d94a36268c93142a866aec6611b4b7f7828333143654",
+      "target_sha256": "530b7b03ff29af41dade433250febd30c0a0668ff015890abbf12227eb50a86d",
       "target_size": 270336
     },
     {
       "path": "ff7/workingdir/data/lang-ja/kernel/kernel.bin",
       "source_sha256": "4cbb863753807ce0b6e3e220f62f83df5528eaac1b5d8743590d3d8b48974211",
-      "target_sha256": "fd19dc7bf7558e5a1977a3138a1771e10d35bcbcc8cdb3c1885a1239c0e4e140",
-      "target_size": 19370
+      "target_sha256": "5544ea376790c06bc4e802fdbc63cf2983fb20435108dfa727f97d6b1efe6abb",
+      "target_size": 19351
     },
     {
       "path": "ff7/workingdir/data/lang-ja/kernel/kernel2.bin",
       "source_sha256": "98324178a1a6befa911d7f22c634ee8865226ee33cda94fcede9adf2e5d14789",
-      "target_sha256": "b99730a0b340521207275967151c17fa4f80d0a33309d09dec751aeff392b5ed",
-      "target_size": 11486
+      "target_sha256": "d18c8a5043c39b1c96051394e71c59c88ad53331fdc6d4408071d91716809d8f",
+      "target_size": 11494
     },
     {
       "path": "ff7/workingdir/data/lang-ja/kernel/window.bin",
@@ -65,8 +65,8 @@
     {
       "path": "ff7/workingdir/data/lang-ja/movies/ending2.avi",
       "source_sha256": "333f4a14638a66a864f3387f331da9930205172671c1a304d2afff73a5ead21f",
-      "target_sha256": "873bdb81c8da160acce8ea1bec8279f3373f5caa52d867116b6a78a95814039a",
-      "target_size": 242628903
+      "target_sha256": "f0effd81b548daf28fbdb43d6e7eb6c74db0f0a3c7ae9b444763031831d75dcb",
+      "target_size": 242051255
     },
     {
       "path": "ff7/workingdir/data/lang-ja/movies/jenova_e.avi",
@@ -1145,19 +1145,19 @@
     {
       "path": "ff7/workingdir/data/minigame/chocobo.lgp",
       "source_sha256": "dd671e6eb75b70b04f7aeeaf0765b6d9262caf53797231e3f94977895d5a60d9",
-      "target_sha256": "220a181c04cc950ac4a840abe2c54050f0de8bae95efed6524e92a57910d931e",
+      "target_sha256": "40cc342d27f9b0388b080abd42578a1165562b71dbd873e2e222462367b4b672",
       "target_size": 4665178
     },
     {
       "path": "ff7/workingdir/data/minigame/condor.lgp",
       "source_sha256": "4abb4e946b68e3dac7693ed00c2f73b59a1a47317d7110cd96fcfd5d824dcb6f",
-      "target_sha256": "598c3125e24cd3bf813737cb1c9a82aad1ceede19c2092df6ba5eddfb0b2d2e1",
+      "target_sha256": "580c3fe72acd0dc06bfd9c1ce05f231e1b80c38a6fe1071168037abc3c7901dc",
       "target_size": 3734995
     },
     {
       "path": "ff7/workingdir/data/minigame/condorj.lgp",
       "source_sha256": "56119a5684f35a55e927745a4d095f73d11ede932ef51c352812e64ee4a6e997",
-      "target_sha256": "f1aa33bd472dcf34fd8202fb9cd5339ba069b51cccb2c31e080ea1ba761e8bca",
+      "target_sha256": "aed7643155faac3af5e9cb01618a187ab2c5a50895a57a3a3d01f0a2f55963ff",
       "target_size": 4476093
     },
     {
@@ -1175,8 +1175,8 @@
     {
       "path": "ff7/workingdir/data/wm/world_ja.lgp",
       "source_sha256": "0e89bb0e1fba0f86510312703ec9f02edd1928efae6f254e57ed0deecbec6564",
-      "target_sha256": "528ebad89f8ea54b4bb5a9cd8b7d09d81a74fb7fb913f0ab8a45269e82e5cb4e",
-      "target_size": 3114867
+      "target_sha256": "214a21e431aaabe2bcb2d9018ccdf366907e0bcef92fe2a51ed5ac60bad15997",
+      "target_size": 3113189
     },
     {
       "path": "ja/FFVII_LAUNCHER.resources.dll",
@@ -1225,6 +1225,90 @@
       "source_absent": true,
       "target_sha256": "8d2fd3568ce170fbc1d175dc4d26e3a8fe7d50a2853a4325fbb1547856de27df",
       "target_size": 48482
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit00a.tex",
+      "source_sha256": "a9b239df37f99d174327851ba492e09a4798473b22725b3c03af44e7a141cd46",
+      "target_sha256": "7f8b5d27f9a9b72ba95ebb7bc83a968d92e3b3b54352412a5352a93ee24f5ba4",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit00b.tex",
+      "source_sha256": "8e89a843da991a5f6149929897cb198fd9c44ecb149fc1d12fae79813336cf64",
+      "target_sha256": "164613f6e75bb75fd18f76647c38d0d043529d30cfe4cd451c3a94e13f6f5f58",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit00c.tex",
+      "source_sha256": "de09404b2bb90dc21202c657fb78f56de28320af5158c295e5c76edd16bb5e5a",
+      "target_sha256": "36bbe6f23aa556c2fb3342c7e22c20a1a95ebb85f2be2add0291fc9e9c40308a",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit00d.tex",
+      "source_sha256": "656015d33d6fff3353d2e101f541f98e9f886e119644ec3f0c7be804cddc6268",
+      "target_sha256": "967967e565337be89267649846b45ccb87da96f6a16d003ceb8b60e75b95d68f",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit01.tex",
+      "source_sha256": "b472477590f26514f4cd9f3aac486c5163a80f6193a173d43a5711a65051abe0",
+      "target_sha256": "604a9bc1d504049c52b3c21b1fa660b8473d0b86236d5f7e0ac4c8e5a2ac6727",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit01a.tex",
+      "source_sha256": "8aa3a92ffd122f994c904d071be6d009f05538b4bfaa61ce27ca95e84b0b4a96",
+      "target_sha256": "966e6f552eb054e2d4e6380447322a5fc59696d4a1d2d2acc3e621c070eb30ed",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit01b.tex",
+      "source_sha256": "71cdf82a9db3e5fcb7ebf0dcd821c109d4ffe9af7736c3fcec82d6c875478bbb",
+      "target_sha256": "1ed20322181e498d837bbc007e3408857ebd296ac1286aedb7a7f97260d20fa5",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit01c.tex",
+      "source_sha256": "cbec5bd63533c829f6decff5484bd98c1c776deb3888930d0b7223a2924dd0c1",
+      "target_sha256": "15ada49d6a350e857dd11a108059ef871b6652366b2e4ed7352f1457927b9dab",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/data/eunit01d.tex",
+      "source_sha256": "0558b6b7b7c8d077bb56f97e72e93299cdc51d18bcc5b2776213e0910bc4bb08",
+      "target_sha256": "7b355eb07bb75b33294ece2965e9c0418d738551184a4a7d66515e2dd0b39c35",
+      "target_size": 66796
+    },
+    {
+      "path": "ff7/workingdir/data/cd/disc_us.lgp",
+      "source_sha256": "902ff3681c91752808e74a890785f0eb1e1d8e084117a41e4fa1a3947f84a7f6",
+      "target_sha256": "6998fc77dd809f7880bc6f4c02606f46625cd8820b1ffaa25029ed46ba67cf07",
+      "target_size": 3009458
+    },
+    {
+      "path": "ff7/workingdir/data/minigame/sub.lgp",
+      "source_sha256": "eec2af34a55b2ea90ba8c61175e2b42123448c97a1ac0718ddcb00f03cb5dcc2",
+      "target_sha256": "c37376b889207414ed393876184d668ff277696def50b72e06475e2511bc29cd",
+      "target_size": 666982
+    },
+    {
+      "path": "ff7/workingdir/data/png/submarinemenu_ja.png",
+      "source_sha256": "53c2b939a50bbac460caaf7e03b7a83fe1febda02e8756f837368c3d53701779",
+      "target_sha256": "668b8d7978a7b860f4d447f55fbd404aa82982cad6f7e8506b7dde621bafbe5c",
+      "target_size": 365089
+    },
+    {
+      "path": "ff7/workingdir/data/movies/ending3.avi",
+      "source_sha256": "c109dafbc3ee2097d2681c49b5a6cf58d58c34b7e4ca9e853be2382a5f818dd1",
+      "target_sha256": "7338bd59aed9bce1307f8338b941e365eaa95646717ad4a61a2169f9539e35ff",
+      "target_size": 20420648
+    },
+    {
+      "path": "ff7/workingdir/data/cd/cr_us.lgp",
+      "source_sha256": "81e10dae36fc7d09eb101115bce7373ac05d5c6184f93b00c0091627f8bc0016",
+      "target_sha256": "2755de9552924605db44dd208c0f234c3ad7969d571db6f07769240a045fba71",
+      "target_size": 2409081
     }
   ],
   "support_files": [
@@ -1240,17 +1324,17 @@
     },
     {
       "path": "runtime.json",
-      "target_sha256": "883ac14fa60a893d412badea5cbf27693c58005613e2b1d901875b326a170f3f",
-      "target_size": 61575
+      "target_sha256": "668ed76d7e88663286e40e62f305d131c08a54956105c34359571e9bb8d060e9",
+      "target_size": 147803
     },
     {
       "path": "scene_normal.bin",
-      "target_sha256": "0bc14b40671427cc70a9d94a36268c93142a866aec6611b4b7f7828333143654",
+      "target_sha256": "530b7b03ff29af41dade433250febd30c0a0668ff015890abbf12227eb50a86d",
       "target_size": 270336
     },
     {
       "path": "scene_triple.bin",
-      "target_sha256": "01a0b7a9bb2cc790fb9cfaf766d710adc883cd2836d052befd7924a6900fb54f",
+      "target_sha256": "d6055858e91b8bc366ff2a59b06eb9202bf585581964d906c0fb2a2513b990d3",
       "target_size": 270336
     },
     {

@@ -6,8 +6,8 @@ namespace IndependentFF7Patch {
   internal readonly string Id,Label,NativeHash,ManifestHash,LauncherSource,LauncherTarget;
   private BuildProfile(string id,string label,string native,string manifest,string source,string target){Id=id;Label=label;NativeHash=native;ManifestHash=manifest;LauncherSource=source;LauncherTarget=target;}
   internal static readonly BuildProfile[] All=new[]{
-   new BuildProfile("steam","Steam","57a23d166d69e46b9e3339f779d4a3c4feb402a989fa7291d0d9b4a1953abb4b","3003b2a9674a7670ff8d582666fa82537d6b6bbba253b8a8fb8be4b60be98876","b9cdad3629703883efc9d5c7427425cf6a8105746e674e4dd3df783b4f044aee","e3d5ff3a6cd89f5cd498b86e74e2410f6f06c265492cf787f5aa6477ea96d190"),
-   new BuildProfile("gog","GOG","458539466a971406c5bfa2d02645de7e5d6dc536463bc6434ecf9edab6c527a6","250839ba2f8e835ac26afe6703fa08563340ec20354242dc7c0b1657c71d230f","e238c582b762d43b531586284c1644ce1417ab242112c3f8f7587fdd15a9c8ee","7704b828a5f1b770a42fc460c71f39f9ddcc0a57894dec6928021e68059c1dc4")
+   new BuildProfile("steam","Steam","57a23d166d69e46b9e3339f779d4a3c4feb402a989fa7291d0d9b4a1953abb4b","40bf577a9b9e9f62a98d6213f434b8296345f2187b66cfb11139ae41fde286bf","b9cdad3629703883efc9d5c7427425cf6a8105746e674e4dd3df783b4f044aee","0b87677fad09fcb9ae2756e4421230f4989fea853b086a55f335739f7bd6d445"),
+   new BuildProfile("gog","GOG","458539466a971406c5bfa2d02645de7e5d6dc536463bc6434ecf9edab6c527a6","18babef1c98c930abf0917c0b1a348d38c636ee039af1dbc84b7d3ff6dbaf38e","e238c582b762d43b531586284c1644ce1417ab242112c3f8f7587fdd15a9c8ee","95745d1539315831fce3d9bf46af95170536647fb9479ad3868426a6a6560b59")
   };
   internal static BuildProfile Detect(string root) {
    string exe=Program.Resolve(root,"FFVII.exe");
